@@ -1,0 +1,115 @@
+{
+  "default_provider": "siliconflow",
+  "providers": {
+    "example": {
+      "base_url": "https://api.example.com/v1",
+      "api_key_env": "EXAMPLE_API_KEY",
+      "thinking_style": "none"
+    },
+    "siliconflow": {
+      "base_url": "https://api.siliconflow.cn/v1",
+      "api_key_env": "SILICONFLOW_API_KEY",
+      "thinking_style": "enable_thinking",
+      "balance": {
+        "path": "/user/info",
+        "fields": ["totalBalance", "balance"],
+        "currency": "CNY"
+      },
+      "models": {
+        "path": "/models",
+        "query": {"type": "text", "sub_type": "chat"}
+      }
+    },
+    "zhipu": {
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "api_key_env": "ZHIPU_API_KEY",
+      "thinking_style": "thinking_type",
+      "thinking_effort": "low"
+    },
+    "longcat": {
+      "base_url": "https://api.longcat.chat/openai/v1",
+      "api_key_env": "LONGCAT_API_KEY",
+      "thinking_style": "thinking_type"
+    },
+    "sensenova": {
+      "base_url": "https://token.sensenova.cn/v1",
+      "api_key_env": "SENSENOVA_API_KEY",
+      "thinking_style": "thinking_type",
+      "rpm": 60
+    },
+    "intern": {
+      "base_url": "https://discovery-api.intern-ai.org.cn/v1",
+      "api_key_env": "INTERN_API_KEY",
+      "thinking_style": "thinking_type",
+      "rpm": 50
+    },
+    "internlm": {
+      "base_url": "https://chat.intern-ai.org.cn/api/v1",
+      "api_key_env": "INTERNLM_API_KEY",
+      "thinking_style": "thinking_mode",
+      "rpm": 28
+    },
+    "modelscope": {
+      "base_url": "https://api-inference.modelscope.cn/v1",
+      "api_key_env": "MODELSCOPE_API_KEY",
+      "thinking_style": "enable_thinking",
+      "rpm": 20
+    },
+    "ark": {
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "api_key_env": "ARK_API_KEY",
+      "thinking_style": "thinking_type"
+    },
+    "kimi": {
+      "base_url": "https://api.moonshot.cn/v1",
+      "api_key_env": "MOONSHOT_API_KEY",
+      "thinking_style": "thinking_type",
+      "drop_temperature": true,
+      "rpm": 3
+    },
+    "nvidia": {
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key_env": "NVIDIA_API_KEY",
+      "thinking_style": "nvidia_template",
+      "use_system_proxy": true,
+      "rpm": 35
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "thinking_style": "openrouter_reasoning",
+      "use_system_proxy": true
+    },
+    "groq": {
+      "base_url": "https://api.groq.com/openai/v1",
+      "api_key_env": "GROQ_API_KEY",
+      "thinking_style": "none",
+      "use_system_proxy": true,
+      "rpm": 28
+    },
+    "gemini": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "api_key_env": "GEMINI_API_KEY",
+      "thinking_style": "reasoning_effort",
+      "use_system_proxy": true,
+      "rpm": 14
+    }
+  },
+  "thinking": {
+    "start_tokens": 16384,
+    "cap_tokens": 65536
+  },
+  "timeout_seconds": {
+    "default": 180,
+    "thinking": 900
+  },
+  "retry": {
+    "network_attempts": 4,
+    "backoff_seconds": 3,
+    "rate_limit_waits": 6,
+    "rate_limit_sleep_seconds": 30,
+    "rate_limit_step_seconds": 10
+  },
+  "log_path": "logs/usage.jsonl",
+  "user_agent": "model-dispatch/0.1"
+}

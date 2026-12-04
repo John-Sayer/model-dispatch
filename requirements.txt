@@ -1,0 +1,2 @@
+# 本包只使用 Python 标准库（3.9 及以上），没有第三方依赖。
+# 保留这个文件是为了让 `pip install -r requirements.txt` 有一个明确的空结果。

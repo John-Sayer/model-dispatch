@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-dispatch"
+version = "0.1.0"
+description = "Route OpenAI-compatible chat requests across multiple providers with prefix routing, fallback and thinking-budget adaptation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "John-Sayer" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+model-dispatch = "model_dispatch.cli:main"
+
+[tool.setuptools]
+packages = ["model_dispatch"]

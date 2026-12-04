@@ -1,0 +1,24 @@
+# 用户自己的配置和运行产物
+config.json
+logs/
+*.log
+
+# 本地检查规则
+*.local.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# 编辑器和系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

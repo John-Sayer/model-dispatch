@@ -1,0 +1,21 @@
+model-dispatch
+Copyright 2026 John-Sayer
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full text.
+
+Third-party components and services:
+
+- No third-party source code is bundled. The package uses only the Python
+  standard library at runtime.
+- Platform names, model names and API endpoints mentioned in the example
+  configuration belong to their respective owners. This project is not
+  affiliated with, endorsed by, or sponsored by any of them.
+- The example configuration contains public API base URLs taken from the
+  providers' documentation. They may change over time; users should check the
+  official documentation and their own account settings.
+- Requests go only to endpoints configured by the user. Users are responsible
+  for complying with each provider's terms of service and quota rules.
+
+The names of the copyright holders may not be used to endorse or promote
+products derived from this software without specific prior written permission.
